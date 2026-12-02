@@ -1,0 +1,30 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Hitfactor Labs Study 005: Does a More Colorful or Higher-Contrast Thumbnail Get More Views?",
+  "description": "Pre-registered within-channel observational study testing thumbnail color saturation and contrast across 1.5 million YouTube videos with a 20% sealed holdout and open replication package. Full interactive write-up: https://hitfactorapp.com/labs/2026-thumbnail-color-contrast/",
+  "version": "1.1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Heisig, Matt",
+      "affiliation": "Hitfactor (https://hitfactorapp.com)"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hitfactorapp.com/labs/2026-thumbnail-color-contrast/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "YouTube",
+    "thumbnails",
+    "color and contrast",
+    "empirical study",
+    "pre-registered",
+    "Hitfactor Labs"
+  ]
+}
